@@ -1,20 +1,23 @@
 <!DOCTYPE html>
-<html>
+<html lang="en">
 
   {% include head.html %}
 
   <body>
 
+    <a class="visually-hidden-focusable skip-link" href="#main">Skip to main content</a>
+
     {% include header.html %}
 
-    <div class="container-fluid">
+    <main id="main" class="container-fluid">
       <div class="row">
         {{ content }}
       </div>
-    </div>
+    </main>
 
     {% include footer.html %}
 
+    <script src="{{ '/js/bootstrap.bundle.min.js' | relative_url }}"></script>
   </body>
 
 </html>

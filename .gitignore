@@ -2,3 +2,6 @@ _site
 *.jekyll-cache
 Gemfile
 Gemfile.lock 
+
+# generated publication cache
+scripts/.openalex_cache.json

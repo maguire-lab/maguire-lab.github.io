@@ -1,50 +1,43 @@
 ---
 title: "Maguire Lab - Publications"
-layout: gridlay
+layout: textlay
 excerpt: "Maguire Lab - Publications."
-sitemap: false
 permalink: /publications/
 ---
 
 # Publications
 
-For a full list of up to date publications go to [Google Scholar](https://scholar.google.ca/citations?user=rHFCtWwAAAAJ&hl=en)
+This list is generated from our [Google Scholar profile](https://scholar.google.ca/citations?user=rHFCtWwAAAAJ&hl=en); lab members are shown in **bold**.
 
-{% assign number_printed = 0 %}
-{% for publi in site.data.publist %}
+{% assign highlights = site.data.publist | where: "highlight", true %}
+{% if highlights.size > 0 %}
+## Selected publications
 
-{% assign even_odd = number_printed | modulo: 2 %}
-{% if publi.highlight == 1 %}
-
-{% if even_odd == 0 %}
-<div class="row">
-{% endif %}
-
-<div class="col-sm-6 clearfix">
- <div class="well">
-  <pubtit>{{ publi.title }}</pubtit>
-  <img src="{{ site.url }}{{ site.baseurl }}/images/pubpic/{{ publi.image }}" class="img-responsive" width="33%" style="float: left" />
-  <p>{{ publi.description }}</p>
-  <p><em>{{ publi.authors }}</em></p>
-  <p><strong><a href="{{ publi.link.url }}">{{ publi.link.display }}</a></strong></p>
-  <p class="text-danger"><strong> {{ publi.news1 }}</strong></p>
-  <p> {{ publi.news2 }}</p>
- </div>
-</div>
-
-{% assign number_printed = number_printed | plus: 1 %}
-
-{% if even_odd == 1 %}
-</div>
-{% endif %}
-
-{% endif %}
+<ol class="publist publist-highlights">
+{% for publi in highlights %}
+<li class="publication">
+<span class="publication-title">{% if publi.url %}<a href="{{ publi.url }}">{{ publi.title }}</a>{% else %}{{ publi.title }}{% endif %}</span>
+<span class="publication-authors">{{ publi.authors | markdownify | remove: '<p>' | remove: '</p>' | strip }}</span>
+<span class="publication-meta">{% if publi.venue %}<em>{{ publi.venue }}</em>{% endif %}{% if publi.year %} ({{ publi.year }}){% endif %}{% if publi.citations > 0 %} &middot; {{ publi.citations }} citation{% if publi.citations != 1 %}s{% endif %}{% endif %}</span>
+{% if publi.description %}<span class="publication-note">{{ publi.description | markdownify | remove: '<p>' | remove: '</p>' | strip }}</span>{% endif %}
+</li>
 {% endfor %}
-
-{% assign even_odd = number_printed | modulo: 2 %}
-{% if even_odd == 1 %}
-</div>
+</ol>
 {% endif %}
 
-<p> &nbsp; </p>
+## All publications
 
+{% assign by_year = site.data.publist | group_by: "year" | sort: "name" | reverse %}
+{% for group in by_year %}
+### {{ group.name }}
+
+<ol class="publist">
+{% for publi in group.items %}
+<li class="publication">
+<span class="publication-title">{% if publi.url %}<a href="{{ publi.url }}">{{ publi.title }}</a>{% else %}{{ publi.title }}{% endif %}</span>
+<span class="publication-authors">{{ publi.authors | markdownify | remove: '<p>' | remove: '</p>' | strip }}</span>
+<span class="publication-meta">{% if publi.venue %}<em>{{ publi.venue }}</em>{% endif %}{% if publi.citations > 0 %} &middot; {{ publi.citations }} citation{% if publi.citations != 1 %}s{% endif %}{% endif %}</span>
+</li>
+{% endfor %}
+</ol>
+{% endfor %}

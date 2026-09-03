@@ -1,12 +1,16 @@
+<section class="card news-card" aria-labelledby="news-heading">
+  <div class="card-body">
+    <h4 id="news-heading" class="card-title">News</h4>
 
-<div class="well">
-<h4>News</h4>
+    <ul class="news-list">
+      {% for article in site.data.news limit:9 %}
+      <li class="news-item">
+        <span class="news-date">{{ article.date }}</span>
+        <span class="news-headline">{{ article.headline | markdownify | remove: '<p>' | remove: '</p>' | strip }}</span>
+      </li>
+      {% endfor %}
+    </ul>
 
-{% for article in site.data.news limit:9 %}
-{{ article.date }}
-<p><em>{{ article.headline | markdownify}}</em></p>
-{% endfor %}
-
-<h4><a href="{{ site.url }}{{ site.baseurl }}/allnews.html">... see all News</a></h4>
-
-</div>
+    <p class="news-more"><a href="{{ '/allnews.html' | relative_url }}">… see all news</a></p>
+  </div>
+</section>

@@ -2,7 +2,6 @@
 title: "Maguire Lab - Home"
 layout: homelay
 excerpt: "Maguire Lab at Dalhousie University."
-sitemap: false
 permalink: /
 ---
 
@@ -15,41 +14,40 @@ Specifically, this former work involves developing and applying novel microbial 
 We largely work on problems related to antimicrobial resistance (AMR) and, in the last couple of years, the COVID-19 pandemic with national and international consortia of clinicians and public health experts.
 Whereas, our broader collaborative data science works includes work exploring online radicalisation with sociologists, patient preference at refugee clinics, and autism-related language-use.
 
-For more details about specific projects, collaborators, and funding sources see [Research](research)).
+For more details about specific projects, collaborators, and funding sources see [Research]({{ site.baseurl }}/research/).
 
-<div markdown="0" id="carousel" class="carousel slide" data-ride="carousel" data-interval="7000" data-pause="hover" >
-    <!-- Items -->
+<div markdown="0" id="carousel" class="carousel slide" data-bs-ride="carousel" data-bs-interval="7000" data-bs-pause="hover" aria-label="Research highlights">
     <div class="carousel-inner" markdown="0">
-        <div class="item active">
-            <img src="{{ site.url }}{{ site.baseurl }}/images/research/research_overview.png" alt="Lab Overview"/>
+        <div class="carousel-item active">
+            <img src="{{ '/images/research/research_overview.png' | relative_url }}" class="d-block w-100" alt="Diagram of the lab's research areas" />
         </div>
-        <div class="item active">
-            <img src="{{ site.url }}{{ site.baseurl }}/images/research/zambi_group.jpg" alt="Lab Team"/>
+        <div class="carousel-item">
+            <img src="{{ '/images/research/zambi_group.jpg' | relative_url }}" class="d-block w-100" loading="lazy" decoding="async" alt="Lab members at the ZAMBI conference" />
         </div>
-        <div class="item">
-            <img src="{{ site.url }}{{ site.baseurl }}/images/research/PhD_network.png" alt="Multi-Omic Network"/>
+        <div class="carousel-item">
+            <img src="{{ '/images/research/PhD_network.png' | relative_url }}" class="d-block w-100" loading="lazy" decoding="async" alt="Multi-omic interaction network" />
         </div>
-        <div class="item">
-            <img src="{{ site.url }}{{ site.baseurl }}/images/research/emist.jpg" alt="NASA E-MIST"/>
+        <div class="carousel-item">
+            <img src="{{ '/images/research/emist.jpg' | relative_url }}" class="d-block w-100" loading="lazy" decoding="async" alt="NASA E-MIST stratospheric payload" />
         </div>
-        <div class="item">
-            <img src="{{ site.url }}{{ site.baseurl }}/images/research/hamr.png" alt="hAMRonization" />
+        <div class="carousel-item">
+            <img src="{{ '/images/research/hamr.png' | relative_url }}" class="d-block w-100" loading="lazy" decoding="async" alt="hAMRonization AMR report summary" />
         </div>
-        <div class="item">
-            <img src="{{ site.url }}{{ site.baseurl }}/images/research/urology.png" alt="Cannibinoids Urology Review" />
+        <div class="carousel-item">
+            <img src="{{ '/images/research/urology.png' | relative_url }}" class="d-block w-100" loading="lazy" decoding="async" alt="Cannabinoids urology review figure" />
         </div>
-        <div class="item">
-            <img src="{{ site.url }}{{ site.baseurl }}/images/research/etd.png" alt="Evolving Threat Detector" />
-        </div>       
+        <div class="carousel-item">
+            <img src="{{ '/images/research/etd.png' | relative_url }}" class="d-block w-100" loading="lazy" decoding="async" alt="Evolving Threat Detector interface" />
+        </div>
     </div>
-  <a class="left carousel-control" href="#carousel" role="button" data-slide="prev">
-    <span class="glyphicon glyphicon-chevron-left" aria-hidden="true"></span>
-    <span class="sr-only">Previous</span>
-  </a>
-  <a class="right carousel-control" href="#carousel" role="button" data-slide="next">
-    <span class="glyphicon glyphicon-chevron-right" aria-hidden="true"></span>
-    <span class="sr-only">Next</span>
-  </a>
+  <button class="carousel-control-prev" type="button" data-bs-target="#carousel" data-bs-slide="prev">
+    <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+    <span class="visually-hidden">Previous</span>
+  </button>
+  <button class="carousel-control-next" type="button" data-bs-target="#carousel" data-bs-slide="next">
+    <span class="carousel-control-next-icon" aria-hidden="true"></span>
+    <span class="visually-hidden">Next</span>
+  </button>
 </div>
 
 We are located in Dalhousie University and have strong ties to the Shared Hospital Lab located at [Sunnybrook Health Sciences Centre](https://sunnybrook.ca/), the [CARD](https://card.mcmaster.ca), the [Canadian Food Inspection Agency](https://inspection.canada.ca/eng/1297964599443/1297965645317), and the [Public Health Agency of Canada](https://www.canada.ca/en/public-health.html).
@@ -57,14 +55,14 @@ This also includes national and international public health consortia such as [I
 
 <iframe width="560" height="315" src="https://www.youtube.com/embed/FCG5wds5EmE?si=bmzcPs2wApK7Y6nr" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
 
-### Joining the Lab 
+## Joining the Lab 
 
- **We are looking for new enthusiastic and creative PhD students to [join the team]({{ site.url }}{{ site.baseurl }}/jobs)!** 
+We don't currently have any open positions but happy to discuss fellowship/scholarship contigent positions with with potential doctoral or postdoctoral applicants. See [the jobs page for more details]({{ '/jobs' | relative_url }})!**
 
-### Funding
+## Funding
 
-We are grateful for funding from Dalhousie University, [CIHR](https://cihr-irsc.gc.ca/e/193.html), [NSERC](https://www.nserc-crsng.gc.ca/index_eng.asp), [CANMOD](https://canmod.net/), [Genome Canada](https://www.genomecanada.ca/), [SSHRC](https://www.sshrc-crsh.gc.ca/home-accueil-eng.aspx), and (via PHA4GE) the [BMGF](https://www.gatesfoundation.org/).
+We are grateful for funding from Dalhousie University, [CIHR](https://cihr-irsc.gc.ca/e/193.html), [NSERC](https://www.nserc-crsng.gc.ca/index_eng.asp), [SSHRC](https://www.sshrc-crsh.gc.ca/home-accueil-eng.aspx), [NFRF](https://sshrc-crsh.canada.ca/funding-financement/nfrf-fnfr/index-eng.aspx), [DRDC](https://science.gc.ca/site/science/en/canadian-safety-and-security-program), [CANMOD](https://canmod.net/), [Genome Canada](https://www.genomecanada.ca/), [NIH-CC](https://www.nih.gov/), and (via PHA4GE) the [BMGF](https://www.gatesfoundation.org/).
 
 <figure class="fourth">
-<img src="{{ site.url }}{{ site.baseurl }}/images/research/funders.png" style="width: 500px">
+<img src="{{ '/images/research/funders.png' | relative_url }}" class="img-fluid" alt="Logos of our funders: CIHR, NSERC, SSRHC, NFRF, DRDC, CANMOD, Genome Canada, and BMGF" loading="lazy" style="max-width: 500px">
 </figure>

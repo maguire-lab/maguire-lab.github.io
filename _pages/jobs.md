@@ -2,7 +2,6 @@
 title: "Maguire Lab - Jobs"
 layout: textlay
 excerpt: "Jobs"
-sitemap: false
 permalink: /jobs
 ---
 
@@ -10,19 +9,19 @@ permalink: /jobs
 
 ## Postdoctoral Positions
 
-**Note: We currently don't have funding for additional postdoctoral positions. We can only welcome you if you have a fellowship. I'd be happy to support you after you apply to our group. Take a look at the [Killam](https://www.dal.ca/faculty/gradstudies/postdoctoral-fellows/postdoctoral-fellowships/killam-pdfs.html), [Canada Postdoctoral Research Awards](https://www.dal.ca/faculty/gradstudies/postdoctoral-fellows/postdoctoral-fellowships/Tri-agency-fellowship.html), or Dalhousie's [Donald Hill Fellowship](https://www.dal.ca/faculty/gradstudies/postdoctoral-fellows/postdoctoral-fellowships/donald-hill-pdf.html)**
+We currently don't have funding for additional postdoctoral positions. We can only welcome you if you have a fellowship.  I'd be happy to help you develop a proposal if you are a good fit for the lab. Take a look at the [Killam](https://www.dal.ca/faculty/gradstudies/postdoctoral-fellows/postdoctoral-fellowships/killam-pdfs.html), [Canada Postdoctoral Research Awards](https://www.dal.ca/faculty/gradstudies/postdoctoral-fellows/postdoctoral-fellowships/Tri-agency-fellowship.html), or Dalhousie's [Donald Hill Fellowship](https://www.dal.ca/faculty/gradstudies/postdoctoral-fellows/postdoctoral-fellowships/donald-hill-pdf.html)
 
 ## PhD Studentship
 
-**Note: We currently don't have open positions for PhD students without their own funding**
+We currently don't have open positions for PhD students without their own funding.
 
 ## Masters Studentships
 
-**Note: We currently don't have open positions for Masters students without their own funding**
+We currently don't have open positions for Masters students without their own funding.
 
 ## Research in Medicine or Residency Research Projects
 
-If you are a medical student or resident that wishes to do a research project in health data science (or more specific infectious disease/medical microbiology computational work) please send me an [email](mailto:finlay.maguire@dal.ca) and we have a chat!
+If you are a medical student or resident that wishes to do a research project related to infectious diseases or medical microbiology (such as genomic/epidemiological/bioinformatics projects related to zoonotic viruses, antimicrobial resistance, or infection prevention and control) please send me an [email](mailto:finlay.maguire@dal.ca) and we can have a chat!
 
 ## Undergraduate Project Students
 
@@ -30,16 +29,20 @@ If you are interested in pursuing a summer internship or honours project, please
 
 Current projects that would be a good fit (although if you have your own idea please get in touch):
 
-- Infectious Disease Bioinformatics/Genomic Epidemiology: Working with clinicians, public health experts to continue development of the [Evolving Threat Detector](https://github.com/fmaguire/evoling_threat_detector). This is a tool that is designed to identify and report new evolving resistance to antibiotics. Great fit for any student interested in front-end development, microbial bioinformatics, machine learning, and/or working as part of an international consortia.
+- Clinical use of genomics for antimicrobial resistance
 
-- Highly Pathogenic Avian Influenza: largescale evolutionary analyses
+- Genomically-informed outbreak detection
 
+- Highly Pathogenic Avian Influenza
 
-<figure>
-<img src="{{ site.baseurl }}/images/research/2023_summer_projects.png" width="1000">
-</figure>
+- Wildlife-associated Coronaviruses
+
 
 <!--- # Past open positions
+<figure>
+<img src="{{ '/images/research/2023_summer_projects.png' | relative_url }}" class="img-fluid" alt="Overview of the 2023 summer student projects" loading="lazy">
+</figure>
+
 
 You find the past job openings here:
 

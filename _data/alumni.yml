@@ -3,68 +3,68 @@
   project: Comparing different tools to identify wildlife-associated coronaviruses within massive raw sequencing databases.
   info: Experiential Learning and Honours Student, starting January 2025
   email: nchao@dal.ca
-  number_educ: 1
-  education1: BSc (Medical science), Dalhousie university (in-progress).
 
+  education:
+    - "BSc (Medical science), Dalhousie university (in-progress)."
 - name: Anya McPherson
   photo: unfilled.jpg
   email: an880784@dal.ca
   project: Evaluating long-read metagenomics for AMR detection
   info: Experiential Learning, starting January 2025
-  number_educ: 1
-  education1: BSc (Microbiology & Immunology/Psychology), Dalhousie university (in-progress).
 
+  education:
+    - "BSc (Microbiology & Immunology/Psychology), Dalhousie university (in-progress)."
 - name: Payton Boettcher
   photo: unfilled.jpg
   project: Curate and analysing a dataset of nested Lateral Gene Transfer events in Bacteria with David Mahoney.
   info: Experiential Learning Student, starting January 2025
-  number_educ: 1
   email: py229677@dal.ca
-  education1: BsC (Microbiology), Dalhousie university (in-progress).
 
+  education:
+    - "BsC (Microbiology), Dalhousie university (in-progress)."
 - name: Peter Jentsch
   photo: jentschp.jpg
   project: Worked on improving use of genomic data in epidemiological modelling of SARS-CoV-2 (jointly supervised with [Dr. Samira Mubareka](https://sunnybrook.ca/research/team/member.asp?t=12&m=417&page=529) at Sunnybrook). 
   info: Postdoctoral Fellow 2021-11 to 2022-11. Now working as a scientific software developer.
   email: pjentsch@uwaterloo.ca
   github: https://github.com/pcjentsch
-  number_educ: 2
-  education1: PhD (Applied Maths) Waterloo, with [Chris Bauch]( https://uwaterloo.ca/applied-mathematics/people-profiles/chris-bauch) & [Madhur Anand](https://uwaterloo.ca/complexity-innovation/people-profiles/madhur-anand)
-  education2: BSc Hons (Applied Maths), Waterloo
 
+  education:
+    - "PhD (Applied Maths) Waterloo, with [Chris Bauch]( https://uwaterloo.ca/applied-mathematics/people-profiles/chris-bauch) & [Madhur Anand](https://uwaterloo.ca/complexity-innovation/people-profiles/madhur-anand)"
+    - "BSc Hons (Applied Maths), Waterloo"
 - name: Yuan Wang
   photo: wangy.jpg
   project: Developing natural language processing (NLP) approaches to improve prediction of language-change/radicalisation in incel online communities (in collaboration with [Dr. Michael Halpin](https://www.dal.ca/faculty/arts/sociology-social-anthropology/faculty-staff/our-faculty/michael-halpin.html) in Sociology)
   info: Undergraduate Student Research Associate 2022-05 to 2023-05
   email: yuanwang@dal.ca
-  number_educ: 1
-  education1: BCS (Computer Science), Dalhousie/Peking University (in-progress)
 
+  education:
+    - "BCS (Computer Science), Dalhousie/Peking University (in-progress)"
 - name: Zahraa Zeinou
   photo: zeinouz.jpg
   project: Short-term project developing data analysis and plotting skills to explore genomic metadata in large sequencing databases. This is being used with global burden of disease data to measure the mismatch between AMR health burden and the availability of microbial sequencing.
   email: zz.gdy.2018@gmail.com
   github: https://github.com/zzeinou
   info: Research Intern 2023-04 to 2023-06 
-  number_educ: 1
-  education1: CEGEP (Health Sciences), Collégial international Sainte-Anne (in-progress)
 
+  education:
+    - "CEGEP (Health Sciences), Collégial international Sainte-Anne (in-progress)"
 - name: Nathan Smith
   photo: smithn.jpg
   email: smith@dal.ca
   github: https://github.com/smithnk
   project: Working on a co-supervised externship at PHAC with genomic epidemiology modellers [Dr. Carmen lia Murall](http://www.goc411.ca/en/413614/Carmen-lia-Murall) and [Dr. Michael Li](https://wzmli.github.io/) focused on COVID-19 wave dynamics. Collaborator on health inequity simulation project led and completing a PhD on frailty epidemiology modelling with NIH's [Dr. Yukiko Asada](https://www.bioethics.nih.gov/people/asada-bio.shtml).
   info: Externship supervision for Yukiko Lab Community Health & Epidemiology PhD student 2023-04 to 2023-08. Postdoctoral fellow at NIH.
-  number_educ: 3
-  education1: PhD (Community Health & Epidemiology), Dalhousie University 
-  education2: MSc (Community Health & Epidemiology), Dalhouse University
-  education3: BSc (Neuroscience), Acadia University
 
+  education:
+    - "PhD (Community Health & Epidemiology), Dalhousie University"
+    - "MSc (Community Health & Epidemiology), Dalhouse University"
+    - "BSc (Neuroscience), Acadia University"
 - name: Devarshi Shah
   photo: shahd.jpg
   project: Computational project as part of the WILD-EPI consortium with governmental, clinical, and academic researchers investigating viral spillovers between human and wildlife populations in Canada. This project is focused on identifying and characterising mutational and evolutionary signatures of animal adaptation associated with SARS-CoV-2 spillover and spillback.
   email: D.Shah@dal.ca
   github: 0
   info: Microbiology & Immunology Honours student 2023-07 to 2024-04
-  number_educ: 1
-  education1: BSc (Microbiology), Dalhousie University (in-progress)
+  education:
+    - "BSc (Microbiology), Dalhousie University (in-progress)"

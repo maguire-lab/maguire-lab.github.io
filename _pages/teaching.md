@@ -2,11 +2,12 @@
 title: "Maguire Lab - Teaching"
 layout: textlay
 excerpt: "Maguire Lab -- Teaching"
-sitemap: false
 permalink: /teaching/
 ---
 
-# Dalhousie Courses
+# Teaching
+
+## Dalhousie Courses
 
 
 ### Bioinformatics Algorithms (CSCI6802/CSCI4181)
@@ -71,9 +72,9 @@ I provide guest lectures on the [clinical applications of bacterial genomics](ht
 ### Secondary Data Analysis (EPAH6054)
 A graduate course in Community Health & Epidemiology primarily taught by Dr. Christy Woolcott. I provide a lecture on on [health data science](https://maguire-lab.github.io/assets/talks/lectures/EPAH6054_health_data_science.pdf)
 
-# Workshops
+## Workshops
 
-## MicroResearch
+### MicroResearch
 This is a workshop that provides multidisciplinary research training and hands-on mentorship for the development of pilot health research projects.
 The aim of this workshop is to bring together diverse individuals with limited prior research experience and help them develop the capacity to ask their own research questions.
 The initiative then provides funding to enact small/pilot projects emerging from these proposals.
@@ -81,12 +82,12 @@ The initiative then provides funding to enact small/pilot projects emerging from
 More details about MicroResearch can be found [here](http://www.microresearch.ca/)
 
 
-## CBW: Pathogen Genomic Epidemiology
+### CBW: Pathogen Genomic Epidemiology
 This is a workshop as part of the Canadian Bioinformatics Workshop series. It is a 3 day course that focuses on intermediate to advanced topics in pathogen genomic epidemiology (such as emerging pathogen detection, epidemiological data integration, typing and clustering, outbreak investigation, and phylodynamics).
 
 - [2025-JUNE-24 offering](https://bioinformaticsdotca.github.io/PGE_2025/)
 
-## CBW: Infectious Disease Genomic Epidemiology
+### CBW: Infectious Disease Genomic Epidemiology
 This is a workshop as part of the Canadian Bioinformatics Workshop series 
 It is a 5-day course that provides an introduction to genomic epidemiology analysis and hands-on practical tutorials demonstrating the use selected analysis tools. The tutorials are designed as self-contained units that include example data and detailed instructions for installation of all required bioinformatics tools or access to publicly available web applications.
 
@@ -113,7 +114,7 @@ Course materials and recordings are freely available:
 - [2024-MAY-17 offering](https://bioinformaticsdotca.github.io/IDE_2024)
 
 
-## Genomics for Antimicrobial Resistance Workshop
+### Genomics for Antimicrobial Resistance Workshop
 
 This was a joint initiative between CLIMB-BIG-DATA, Public Health Alliance for Genomic Epidemiology (PHA4GE) and Joint Programming Initiative on Antimicrobial Resistance (JPIAMR) workshop.
 This workshop was developed to provide high-level training in the genomics methods for the analysis of antimicrobial resistance.

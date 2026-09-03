@@ -1,25 +1,26 @@
-<div class="navbar navbar-default navbar-fixed-top" role="navigation">
+<nav class="navbar navbar-expand-lg navbar-light bg-light fixed-top" aria-label="Main navigation">
   <div class="container-fluid">
-	<div class="navbar-header">
-	  <button type="button" class="navbar-toggle collapsed" data-toggle="collapse" data-target="#navbar-collapse-1" aria-expanded="false">
-		<span class="sr-only">Toggle navigation</span>
-		<span class="icon-bar"></span>
-		<span class="icon-bar"></span>
-		<span class="icon-bar"></span>
-	  </button>
-	
-    <a class="navbar-brand" href="{{ site.url }}{{ site.baseurl }}/">Maguire Lab @ Dalhousie University</a>
-	</div>
-	<div class="collapse navbar-collapse" id="navbar-collapse-1">
-	  <ul class="nav navbar-nav navbar-right">
-		<li><a href="{{ site.url }}{{ site.baseurl }}/">Home</a></li>
-		<li><a href="{{ site.url }}{{ site.baseurl }}/team">Team</a></li>
-		<li><a href="{{ site.url }}{{ site.baseurl }}/jobs">Jobs</a></li>
-		<li><a href="{{ site.url }}{{ site.baseurl }}/research">Research</a></li>
-		<li><a href="{{ site.url }}{{ site.baseurl }}/publications">Publications</a></li>
-		<li><a href="{{ site.url }}{{ site.baseurl }}/teaching">Teaching</a></li>
-		<li><a href="{{ site.url }}{{ site.baseurl }}/blog">Blog</a></li>
-	  </ul>
-	</div>
+    <a class="navbar-brand" href="{{ '/' | relative_url }}">Maguire Lab @ Dalhousie University</a>
+
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse"
+            data-bs-target="#main-nav" aria-controls="main-nav"
+            aria-expanded="false" aria-label="Toggle navigation">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+
+    <div class="collapse navbar-collapse" id="main-nav">
+      <ul class="navbar-nav ms-auto">
+        {% assign nav = "Home,/|Team,/team/|Jobs,/jobs|Research,/research/|Publications,/publications/|Teaching,/teaching/" | split: "|" %}
+        {% for item in nav %}
+          {% assign parts = item | split: "," %}
+          {% assign link = parts[1] %}
+          <li class="nav-item">
+            <a class="nav-link{% if page.url == link %} active{% endif %}"
+               href="{{ link | relative_url }}"
+               {% if page.url == link %}aria-current="page"{% endif %}>{{ parts[0] }}</a>
+          </li>
+        {% endfor %}
+      </ul>
+    </div>
   </div>
-</div>
+</nav>

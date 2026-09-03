@@ -1,169 +1,333 @@
 ---
-# main.scss
+# main.scss -- custom styles layered on top of vendored Bootstrap 5
+# (css/bootstrap.min.css, linked separately in _includes/head.html).
 ---
-@import "bootstrap";
 
-img { margin-bottom: 24px; 
-     margin-top: 17px; 
-    border-radius:2%;
-}
-
+/* ---------- Layout ---------- */
 
 body {
-	padding-top: 70px;
-}
-
-figcaption {
-    text-align: right;
-    margin-top: -20px;
-    margin-bottom: 20px;
-}
-
-
-
-/* Top navigation bar */
-p.byline {
-	text-align: center;
-	font-size: 18px;
-	line-height: 36px;
-	margin-top: -24px;
-	margin-bottom: 48px;
+  /* Clears the fixed navbar. */
+  padding-top: 70px;
 }
 
 .container-fluid {
   margin-right: auto;
   margin-left: auto;
-  max-width: 1000px; /* or 950px */
+  max-width: 1000px;
 }
 
-/* Home, News */
-#newsid p {
-	text-align: left;
-}
-#homeidtmp h1 {
-	text-align: center;
-}
-
-
-#homeidtmp h1 {
-	text-align: center;
+.skip-link {
+  position: absolute;
+  top: 0.5rem;
+  left: 0.5rem;
+  z-index: 1100;
+  padding: 0.5rem 0.75rem;
+  background: #fff;
+  border-radius: 4px;
 }
 
-#newsid img {
-	margin-top: 6px;
-	margin-bottom: 6px;
+figure img,
+.content-photo img {
+  max-width: 100%;
+  height: auto;
 }
 
-/* Team & Publications */
-#gridid img { margin: 16px 22px 6px 0; border-radius:10%; box-shadow: 2px 2px 5px #888888 }
-#homeid img { margin: 0 0 0 0; border-radius:5%; box-shadow: 0px 0px 0px #888888 }
-#picid img { margin: 6px 3px 60px 6px; border-radius:1%; box-shadow: 2px 2px 5px #888888 }
-#gridid .row { margin-bottom: 24px; }
-
-
-/* Grid overrides */
-.col-sm-1, .col-sm-2, .col-sm-3, .col-sm-5, .col-sm-6,
-.col-sm-7, .col-sm-8, .col-sm-9, .col-sm-10, .col-sm-11, .col-sm-12 {
-	padding-left: 16px;
-	padding-right: 16px;
+figcaption {
+  text-align: right;
+  margin-top: -20px;
+  margin-bottom: 20px;
 }
 
-/* Grid overrides */
-.col-sm-4 {
-	padding-left: 26px;
-	padding-right: 26px;
+/* ---------- Typography & section headings ---------- */
+
+:root {
+  --ml-ink: #1c1f23;
+  --ml-muted: #5a6570;
+  --ml-rule: #e3e6ea;
+  /* Dalhousie gold, used only as a small accent on headings. */
+  --ml-accent: #ffcc00;
 }
 
+body {
+  color: var(--ml-ink);
+}
 
-/* Carusel */
+h1, h2, h3, h4, h5, h6 {
+  color: var(--ml-ink);
+  font-weight: 600;
+  line-height: 1.25;
+  letter-spacing: -0.01em;
+  text-wrap: balance;
+}
+
+/* Page title: one per page, ruled off with a gold accent. */
+h1 {
+  position: relative;
+  margin-bottom: 1.4rem;
+  padding-bottom: 0.55rem;
+  font-size: clamp(1.9rem, calc(1.55rem + 1.3vw), 2.35rem);
+  border-bottom: 1px solid var(--ml-rule);
+}
+
+h1::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  bottom: -2px;
+  width: 3.25rem;
+  height: 3px;
+  background-color: var(--ml-accent);
+}
+
+/* Section break: a hairline plus plenty of air above each section. */
+h2 {
+  margin-top: 3rem;
+  margin-bottom: 1rem;
+  padding-top: 1.6rem;
+  font-size: 1.45rem;
+  border-top: 1px solid var(--ml-rule);
+}
+
+/* Subsection: a gold marker in the margin rather than another rule. */
+h3 {
+  margin-top: 2.1rem;
+  margin-bottom: 0.6rem;
+  padding-left: 0.85rem;
+  font-size: 1.15rem;
+  border-left: 3px solid var(--ml-accent);
+}
+
+h4 {
+  margin-top: 1.5rem;
+  font-size: 1.05rem;
+}
+
+/* A section that opens a column needs nothing to separate it from. */
+#textid > :first-child,
+#homeid > :first-child,
+.post-content > :first-child {
+  margin-top: 0;
+}
+
+h1 + h2,
+#textid > h2:first-child,
+#homeid > h2:first-child {
+  margin-top: 1.75rem;
+  padding-top: 0;
+  border-top: 0;
+}
+
+h2 + h3,
+h3 + h4 {
+  margin-top: 1.25rem;
+}
+
+hr {
+  margin: 2.75rem 0;
+  border: 0;
+  border-top: 1px solid var(--ml-rule);
+  opacity: 1;
+}
+
+figure {
+  margin: 1.75rem 0;
+}
+
+/* ---------- Carousel ---------- */
 
 .carousel {
-    border-radius: 0px 0px 0px 0px;
-
-    /*
-    overflow: hidden;
-    margin-bottom: 20px;
-    margin-top: 20px;
-    margin-left: 30px;
-    margin-right: 30px;*/
+  margin-bottom: 24px;
 }
 
-carousel-inner img {
-    margin: auto;
-    height: 250px;
+.carousel-inner img {
+  margin: auto;
+  max-height: 320px;
+  width: auto;
+  max-width: 100%;
+  object-fit: contain;
 }
 
-/*.carousel-inner>.item>img, .carousel-inner>.item>a>img{
-    height:250px;
-    margin: auto;
-}*/
-
-/* Content text */
-.content {
-	padding-left: 26px;
-	padding-right: 26px;
-  font-size: 16px;
-	font-weight: 300;
-  font-style: normal;
+/* The default control icons are white and vanish on pale slides. */
+.carousel-control-prev-icon,
+.carousel-control-next-icon {
+  filter: invert(1) grayscale(100%);
 }
 
-/* Content text */
-.content-photo {
-	padding-left: 6px;
-	padding-right: 6px;
+/* ---------- News ---------- */
+
+.news-card {
+  margin-bottom: 24px;
 }
 
-.alumni1 {
-	font-size: 18px;
-	font-weight: 300;
-	line-height: 12px;
+/* Matches the gold accent used on the page headings. */
+.news-card .card-title {
+  display: inline-block;
+  margin-bottom: 1rem;
+  padding-bottom: 0.35rem;
+  border-bottom: 3px solid var(--ml-accent);
+  font-size: 1.2rem;
 }
 
-.alumni2 {
-	font-size: 15px;
-	font-weight: 200;
-	line-height: 10px;
-	padding-left: 20px;
+.news-list {
+  list-style: none;
+  padding-left: 0;
+  margin-bottom: 0.5rem;
 }
 
-.pub1 {
-  font-family: "Helvetica Neue", Helvetica, Arial, sans-serif;
-	font-size: 19px;
-	font-weight: 300;
-	line-height: 23px;
-  color: black;
-  cursor:pointer;
+.news-item {
+  margin-bottom: 0.9rem;
+  font-size: 0.95rem;
 }
 
-.pub1:hover{
-color:black;
-  text-decoration: underline;
-  text-decoration-color: darkgray;
+.news-date {
+  display: block;
+  color: #6c757d;
+  font-size: 0.85rem;
 }
 
-.pub2 {
-  font-family: "Helvetica Neue", "Helvetica", "Arial", "sans-serif";
-	font-size: 16px;
-  font-weight: 200;
-  color: black;
-  pointer-events: none;
+.news-headline {
+  display: block;
+  font-style: italic;
 }
 
-.bigspacer {
-	height: 20px;
+/* ---------- People ---------- */
+
+.member-grid {
+  margin-top: 1.5rem;
+  margin-bottom: 0.5rem;
 }
 
-.regtext {
-	font-size: 16px;
-  color: black;
-  cursor:pointer;
+/* h-100 on the card makes every card in a row match the tallest one. */
+.member-card {
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+  padding: 1.15rem 1.25rem 1.25rem;
+  background-color: #fff;
+  border: 1px solid var(--ml-rule);
+  border-radius: 8px;
 }
 
-regtext:hover{
-color:black;
-  text-decoration: underline;
-  text-decoration-color: darkgray;
+.member-header {
+  display: flex;
+  align-items: flex-start;
+  gap: 1rem;
+  margin-bottom: 0.85rem;
 }
+
+.member-photo {
+  flex: 0 0 auto;
+  width: 96px;
+  height: 96px;
+  object-fit: cover;
+  border-radius: 10%;
+  box-shadow: 0 1px 4px rgba(0, 0, 0, 0.18);
+}
+
+.member-name {
+  margin-top: 0;
+  margin-bottom: 0.25rem;
+  font-size: 1.05rem;
+}
+
+.member-role {
+  margin-bottom: 0;
+  font-size: 0.95rem;
+  color: var(--ml-muted);
+}
+
+.member-education {
+  margin-bottom: 0.75rem;
+  padding-left: 1.15rem;
+  font-size: 0.92rem;
+}
+
+.member-education li {
+  margin-bottom: 0.2rem;
+}
+
+.member-project {
+  margin-bottom: 0;
+  font-size: 0.92rem;
+}
+
+/* Keep the card padding tidy whatever the last block happens to be. */
+.member-card > :last-child {
+  margin-bottom: 0;
+}
+
+.member-link {
+  margin-left: 0.3rem;
+  color: inherit;
+}
+
+.member-icon {
+  width: 1.1rem;
+  height: 1.1rem;
+  vertical-align: -0.15rem;
+}
+
+@media (max-width: 400px) {
+  .member-header {
+    gap: 0.75rem;
+  }
+
+  .member-photo {
+    width: 76px;
+    height: 76px;
+  }
+}
+
+/* ---------- Publications ---------- */
+
+.publist {
+  list-style: none;
+  padding-left: 0;
+}
+
+.publication {
+  margin-bottom: 1.1rem;
+  padding-left: 0.85rem;
+  border-left: 3px solid var(--ml-rule);
+}
+
+.publist {
+  margin-bottom: 2rem;
+}
+
+.publication-title {
+  display: block;
+  font-size: 1.05rem;
+  line-height: 1.35;
+}
+
+.publication-authors,
+.publication-meta,
+.publication-note {
+  display: block;
+  font-size: 0.9rem;
+  color: #495057;
+}
+
+.publication-meta {
+  color: #6c757d;
+}
+
+/* ---------- Footer ---------- */
+
+.site-footer {
+  margin-top: 48px;
+  padding: 24px 0;
+  background-color: #f8f9fa;
+  border-top: 1px solid #dee2e6;
+  font-size: 0.9rem;
+}
+
+.site-footer address {
+  margin-bottom: 0;
+}
+
+/* ---------- Utilities kept from the old theme ---------- */
 
 .center {
   text-align: center;
@@ -172,5 +336,3 @@ color:black;
 .clear {
   clear: both;
 }
-
-.fa { display:inline; }
