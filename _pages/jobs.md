@@ -25,17 +25,14 @@ If you are a medical student or resident that wishes to do a research project re
 
 ## Undergraduate Project Students
 
-If you are interested in pursuing a summer internship or honours project, please send me an [email](mailto:finlay.maguire@dal.ca) early in the academic year so we can try and apply for funding to pay you (e.g., NSERC USRA). State why you are interested, the sort of project you would like to do, and attach your CV. If you are applying to fulfill specific program requirements (e.g., honours), note this in your email!
+If you are interested in pursuing a summer internship or honours project, please send me an [email](mailto:finlay.maguire@dal.ca) early in the academic year so we can apply for funding to pay you (e.g., NSERC USRA). State why you are interested, the sort of project you would like to do, and attach your CV. If you are applying to fulfill specific program requirements (e.g., honours), note this in your email!
 
 Current projects that would be a good fit (although if you have your own idea please get in touch):
 
 - Clinical use of genomics for antimicrobial resistance
-
 - Genomically-informed outbreak detection
-
-- Highly Pathogenic Avian Influenza
-
-- Wildlife-associated Coronaviruses
+- Highly pathogenic avian influenza
+- Wildlife-associated coronaviruses
 
 
 <!--- # Past open positions
@@ -48,5 +45,5 @@ You find the past job openings here:
 
 - [CANMOD Postdoctoral Fellow]({{ site.baseurl }}/assets/jobs/2021_canmod_postdoc.pdf)
 
-- USRA: Computational Social Science. Using Natural Language Processing methods to investigate online radicalisation. Building on existing work with colleagues in Sociology (e.g., [recent qualitative work](https://journals.sagepub.com/doi/full/10.1177/1097184X211017954)). Would be a great fit for any student interested in NLP, computational social science, social media data, or radicalisation. 
+- USRA: Computational Social Science. Using Natural Language Processing methods to investigate online radicalisation. Building on existing work with colleagues in Sociology (e.g., [recent qualitative work](https://journals.sagepub.com/doi/full/10.1177/1097184X211017954)). Would be a great fit for any student interested in NLP, computational social science, social media data, or radicalisation.
 -->

@@ -9,7 +9,7 @@ permalink: /team/
 
 ## Group Members
 
-**We are looking for new enthusiastic and creative PhD students to [join the team]({{ site.baseurl }}/jobs)!**
+We don't currently have open positions, but we are happy to hear from prospective students and postdocs with their own funding — see [the jobs page]({{ '/jobs' | relative_url }}) for details.
 
 {% include member_grid.html members=site.data.team_members photo_dir="team" %}
 

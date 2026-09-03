@@ -1,7 +1,7 @@
 - name: Nathan Chao
   photo: nchao.jpg
   project: Comparing different tools to identify wildlife-associated coronaviruses within massive raw sequencing databases.
-  info: Experiential Learning and Honours Student, starting January 2025
+  info: Experiential Learning and Honours Student, started January 2025
   email: nchao@dal.ca
 
   education:
@@ -10,14 +10,14 @@
   photo: unfilled.jpg
   email: an880784@dal.ca
   project: Evaluating long-read metagenomics for AMR detection
-  info: Experiential Learning, starting January 2025
+  info: Experiential Learning Student, started January 2025
 
   education:
     - "BSc (Microbiology & Immunology/Psychology), Dalhousie university (in-progress)."
 - name: Payton Boettcher
   photo: unfilled.jpg
   project: Curate and analysing a dataset of nested Lateral Gene Transfer events in Bacteria with David Mahoney.
-  info: Experiential Learning Student, starting January 2025
+  info: Experiential Learning Student, started January 2025
   email: py229677@dal.ca
 
   education:
@@ -45,7 +45,7 @@
   project: Short-term project developing data analysis and plotting skills to explore genomic metadata in large sequencing databases. This is being used with global burden of disease data to measure the mismatch between AMR health burden and the availability of microbial sequencing.
   email: zz.gdy.2018@gmail.com
   github: https://github.com/zzeinou
-  info: Research Intern 2023-04 to 2023-06 
+  info: Research Intern 2023-04 to 2023-06
 
   education:
     - "CEGEP (Health Sciences), Collégial international Sainte-Anne (in-progress)"
@@ -54,7 +54,7 @@
   email: smith@dal.ca
   github: https://github.com/smithnk
   project: Working on a co-supervised externship at PHAC with genomic epidemiology modellers [Dr. Carmen lia Murall](http://www.goc411.ca/en/413614/Carmen-lia-Murall) and [Dr. Michael Li](https://wzmli.github.io/) focused on COVID-19 wave dynamics. Collaborator on health inequity simulation project led and completing a PhD on frailty epidemiology modelling with NIH's [Dr. Yukiko Asada](https://www.bioethics.nih.gov/people/asada-bio.shtml).
-  info: Externship supervision for Yukiko Lab Community Health & Epidemiology PhD student 2023-04 to 2023-08. Postdoctoral fellow at NIH.
+  info: Externship supervision for Yukiko Lab Community Health & Epidemiology PhD Student 2023-04 to 2023-08. Postdoctoral fellow at NIH.
 
   education:
     - "PhD (Community Health & Epidemiology), Dalhousie University"
@@ -65,6 +65,6 @@
   project: Computational project as part of the WILD-EPI consortium with governmental, clinical, and academic researchers investigating viral spillovers between human and wildlife populations in Canada. This project is focused on identifying and characterising mutational and evolutionary signatures of animal adaptation associated with SARS-CoV-2 spillover and spillback.
   email: D.Shah@dal.ca
   github: 0
-  info: Microbiology & Immunology Honours student 2023-07 to 2024-04
+  info: Microbiology & Immunology Honours Student 2023-07 to 2024-04
   education:
     - "BSc (Microbiology), Dalhousie University (in-progress)"
