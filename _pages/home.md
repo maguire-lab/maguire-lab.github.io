@@ -27,6 +27,12 @@ For more details about specific projects, collaborators, and funding sources see
             <img src="{{ '/images/research/zambi_group.jpg' | relative_url }}" class="d-block w-100" loading="lazy" decoding="async" alt="Lab members at the ZAMBI conference" />
         </div>
         <div class="carousel-item">
+            <img src="{{ '/images/research/zambi_opening.jpg' | relative_url }}" class="d-block w-100" loading="lazy" decoding="async" alt="Opening session of the ZAMBI 2026 conference in a Dalhousie lecture theatre" />
+        </div>
+        <div class="carousel-item">
+            <img src="{{ '/images/research/zambi_attendees.jpg' | relative_url }}" class="d-block w-100" loading="lazy" decoding="async" alt="Group photo of ZAMBI 2026 conference attendees" />
+        </div>
+        <div class="carousel-item">
             <img src="{{ '/images/research/PhD_network.png' | relative_url }}" class="d-block w-100" loading="lazy" decoding="async" alt="Multi-omic interaction network" />
         </div>
         <div class="carousel-item">
